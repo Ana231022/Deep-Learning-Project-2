@@ -1,0 +1,7 @@
+{
+  "prompt": "v3",
+  "preset": "attn4_mlp1",
+  "stage": "grpo",
+  "step": 400,
+  "seed": 42
+}

@@ -1,0 +1,58 @@
+[
+  {
+    "all": 0.9633333333333334,
+    "easy": 1.0,
+    "medium": 1.0,
+    "hard": 0.89,
+    "invalid": 0.0,
+    "step": 0
+  },
+  {
+    "all": 0.95,
+    "easy": 1.0,
+    "medium": 1.0,
+    "hard": 0.85,
+    "invalid": 0.0,
+    "step": 50
+  },
+  {
+    "all": 0.9566666666666667,
+    "easy": 1.0,
+    "medium": 1.0,
+    "hard": 0.87,
+    "invalid": 0.0,
+    "step": 100
+  },
+  {
+    "all": 0.96,
+    "easy": 1.0,
+    "medium": 1.0,
+    "hard": 0.88,
+    "invalid": 0.0,
+    "step": 150
+  },
+  {
+    "all": 0.9566666666666667,
+    "easy": 1.0,
+    "medium": 1.0,
+    "hard": 0.87,
+    "invalid": 0.0,
+    "step": 200
+  },
+  {
+    "all": 0.96,
+    "easy": 1.0,
+    "medium": 1.0,
+    "hard": 0.88,
+    "invalid": 0.0,
+    "step": 250
+  },
+  {
+    "all": 0.96,
+    "easy": 1.0,
+    "medium": 1.0,
+    "hard": 0.88,
+    "invalid": 0.0,
+    "step": 300
+  }
+]

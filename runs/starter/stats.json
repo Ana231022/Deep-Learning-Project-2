@@ -1,0 +1,8 @@
+{
+  "trainable_parameters": 540672,
+  "seconds": 141.90700000000652,
+  "peak_allocated_gib": 1.183133602142334,
+  "gpu": "NVIDIA GeForce RTX 5080",
+  "steps": 150,
+  "seed": 42
+}

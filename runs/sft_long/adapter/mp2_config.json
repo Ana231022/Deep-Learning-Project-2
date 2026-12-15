@@ -1,0 +1,7 @@
+{
+  "prompt": "v2",
+  "preset": "attn4_mlp1",
+  "stage": "sft",
+  "seed": 42,
+  "pick": "longest"
+}

@@ -1,0 +1,4 @@
+model,all,easy,medium,hard,invalid
+Frozen base (v1),0.4633333333333333,0.95,0.41,0.03,0.0033333333333333335
+Starter GRPO baseline,0.47333333333333333,0.96,0.44,0.02,0.0
+Our GRPO (main),0.5433333333333333,1.0,0.58,0.05,0.0

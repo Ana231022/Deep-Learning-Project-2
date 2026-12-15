@@ -1,0 +1,12 @@
+{
+  "trainable_parameters": 955392,
+  "seconds": 201.2970000000205,
+  "examples": 1222,
+  "val": {
+    "all": 0.8833333333333333,
+    "easy": 1.0,
+    "medium": 1.0,
+    "hard": 0.65,
+    "invalid": 0.0
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "prompt": "v1",
+  "preset": "qv8",
+  "stage": "grpo",
+  "step": 150,
+  "seed": 42
+}

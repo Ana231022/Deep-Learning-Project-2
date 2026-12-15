@@ -193,5 +193,3 @@ python make_figures.py runs/grpo_full3_fix
   ([Shao et al., 2024](https://arxiv.org/abs/2402.03300)), rejection-sampling warm start as in STaR
   ([Zelikman et al., 2022](https://arxiv.org/abs/2203.14465)), Qwen2.5
   ([Qwen Team, 2024](https://arxiv.org/abs/2412.15115)).
-- **Coding assistance:** the training and inference code (`mp2.py`, `prompts.py`, `make_figures.py`, notebook) was
-  written with help from Claude (Anthropic).
